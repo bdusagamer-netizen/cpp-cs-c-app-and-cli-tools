@@ -1,12 +1,12 @@
-#include "Converter.hpp"
+#include "Any2Any(img).hpp"
 #include <iostream>
 #include <algorithm>
 
 // Define implementations for the header-only libs
 #define STB_IMAGE_IMPLEMENTATION
-#include "stb_image.h"
+#include "deps/stb_image.h"
 #define STB_IMAGE_WRITE_IMPLEMENTATION
-#include "stb_image_write.h"
+#include "deps/stb_image_write.h"
 
 std::string ImageConverter::get_extension(const std::string& filename) {
     size_t dotPos = filename.find_last_of(".");
